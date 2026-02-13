@@ -17,6 +17,6 @@
   },
   "homepage": "https://github.com/arun-dev-web/website#readme",
   "dependencies": {
-    "express": "^4.17.1"
+    "express": "^4.22.1"
   }
 }
